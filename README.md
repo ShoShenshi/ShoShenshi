@@ -31,7 +31,7 @@ I find immense comfort when ponies cuddle / use me to hide! I looveee affection.
   
   Please be patient for me to respond to your messages if I do not see them right away . . I am , again , usually not ontab. I get kind of annoyed with people who are not patient . . (╯︵╰,)
  
-  My name usually has what im doing or what im feeling or what im doing !
+  My name usually has what im doing or what im feeling !
   
   Nonsharers, I advice no interaction with me . I find it kind of awkward if you are possesive over a characters I like . . . Soft shaerers, if you share a yume with my pony and get uncomfy, PLEASE TELL ME.  I will change the pony I have on, its no issue at all I promise <3 (＞﹏＜)
 
@@ -70,7 +70,7 @@ Unpatient people, please steer clear . I am a sensitive soul and dislike dealing
 <details>
 <summary>My Yumes (๑>◡<๑)! </summary>
 
-***Ryland Grace.*** Project Hail Mary. Romantic. <ins>Softsharing.
+***Ryland Grace.*** Project Hail Mary. Familial. <ins>Softsharing.
 
 <img width="250" height="141" alt="tumblr_42c94c1adf742341e4e4ebd7ae6f3bdb_a2625413_250" src="https://github.com/user-attachments/assets/153792c8-e5f4-40fb-82c3-b70b8f933ad5" />
 
@@ -78,11 +78,11 @@ Unpatient people, please steer clear . I am a sensitive soul and dislike dealing
 
 <img width="400" height="225" alt="tumblr_4940a8694d2f6c0e1f9ddba3fd94213f_dfcea889_400" src="https://github.com/user-attachments/assets/de54b614-37c8-4650-afb8-4a9d11428419" />
 
-***Tenya Iida.*** My Hero Academia. Romantic. <ins>Prosharing<ins/>.
+***Tenya Iida.*** My Hero Academia. Familial. <ins>Prosharing<ins/>.
 
 <img width="198" height="112" alt="tumblr_ed20c2e1f417bc19f792fc8ac2e751d0_4385e20d_250" src="https://github.com/user-attachments/assets/d699144e-118c-4e40-8ea8-799d39545f64" />
 
-***Kyouya Ootori.*** Ouran Highschool Host Club. Romantic. <ins>Prosharing.
+***Kyouya Ootori.*** Ouran Highschool Host Club. Platonic. <ins>Prosharing.
 
 <img width="99" height="56" alt="tumblr_62df32c89341d5c5b0e4911bdcd005c0_ab487c5a_100" src="https://github.com/user-attachments/assets/642b1c36-9495-43bb-a037-5a62e583fdda" />
 
@@ -94,7 +94,7 @@ Unpatient people, please steer clear . I am a sensitive soul and dislike dealing
 
 <img width="99" height="56" alt="tumblr_4f8036051a277ef9c18e50a4695c7ba3_5caaa03a_100" src="https://github.com/user-attachments/assets/d4433ead-95ff-4ac8-b029-e529b7df4168" />
 
-***Herman*** Dispatch. Romantic. <ins>Softsharing.
+***Herman*** Dispatch. Familial. <ins>Softsharing.
 
 <img width="97" height="54" alt="tumblr_76e936acb984d203836f457bb81c7523_1b27fb0c_100" src="https://github.com/user-attachments/assets/771a64ad-ba6b-4cf8-acdf-aa50388d33dd" />
 
@@ -102,7 +102,7 @@ Unpatient people, please steer clear . I am a sensitive soul and dislike dealing
 
 <img width="99" height="56" alt="tumblr_5307404416c9392338e41de4b762c469_54f63ce8_100" src="https://github.com/user-attachments/assets/606457b6-1274-4177-be33-247f69fe4765" />
 
-***L Lawliet*** Death Note. Romantic. <ins>Softsharing.
+***L Lawliet*** Death Note. Platonic. <ins>Softsharing.
 
 <img width="198" height="112" alt="tumblr_ad785ab4facffacb106d0a436c2415b3_68b38cea_250" src="https://github.com/user-attachments/assets/1c4117a9-3b1e-4a0d-b621-588b5b9146e6" />
 
